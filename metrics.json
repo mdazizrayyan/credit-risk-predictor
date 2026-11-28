@@ -1,0 +1,20 @@
+{
+  "Logistic regression (default weights)": {
+    "accuracy": 0.775,
+    "recall_default": 0.583,
+    "precision_default": 0.636,
+    "roc_auc": 0.8
+  },
+  "Logistic regression (class-balanced)": {
+    "accuracy": 0.75,
+    "recall_default": 0.8,
+    "precision_default": 0.558,
+    "roc_auc": 0.801
+  },
+  "Random forest (class-balanced)": {
+    "accuracy": 0.765,
+    "recall_default": 0.617,
+    "precision_default": 0.607,
+    "roc_auc": 0.799
+  }
+}
